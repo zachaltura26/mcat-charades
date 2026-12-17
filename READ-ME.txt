@@ -1,0 +1,11 @@
+High Yield website files
+
+Upload everything in this folder together, keeping the icons folder as it is:
+  index.html      the app
+  sw.js           makes it work offline
+  manifest.json   name and icon for "Add to Home Screen"
+  icons/          app icons (icon-1024.png is the size the App Store asks for)
+
+The site must use https. Tilt and offline play don't work without it.
+If your old site has a native-bridge.js file, keep it.
+When you change sw.js, raise the number in high-yield-v8 so phones pick up the new copy.

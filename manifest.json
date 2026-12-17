@@ -1,25 +1,29 @@
 {
-  "name": "High Yield! MCAT Heads-Up",
+  "name": "High Yield",
   "short_name": "High Yield",
-  "description": "A fast MCAT heads-up study game for casual review and party-style practice.",
+  "description": "MCAT charades for you and your friends",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#FFFDF5",
-  "theme_color": "#FFFDF5",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
   "icons": [
     {
       "src": "icons/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     },
     {
       "src": "icons/icon-512.png",
       "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "maskable"
     }
   ]
 }
